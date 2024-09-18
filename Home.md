@@ -2,10 +2,10 @@ Welcome to the Network of Biostatisticians for RECOVER (NBR) wiki!
 
 ## Wiki structure
 
-### 1. Code README
-### 2. RECOVER study design
-### 3. REDCap and data structure
-### 4. 
+1. Code README
+2. RECOVER study design
+3. REDCap and data structure
+4. 
 
 ## NBR training program topics
 
