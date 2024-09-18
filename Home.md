@@ -5,7 +5,12 @@ Welcome to the Network of Biostatisticians for RECOVER (NBR) wiki!
 1. Code README
 2. RECOVER study design
 3. REDCap and data structure
-4. 
+4. Adult cohort building and analysis considerations
+4. Pediatric cohort building and analysis considerations
+5. Data elements - Adult
+6. Data elements - Pediatric
+7. Data elements - Pregnancy and congenital
+8. Symptoms and PASC
 
 ## NBR training program topics
 
