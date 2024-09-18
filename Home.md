@@ -1,2 +1,2 @@
-# ### Welcome to the Network of Biostatisticians for RECOVER (NBR) Wiki!
+### Welcome to the Network of Biostatisticians for RECOVER (NBR) Wiki!
 
