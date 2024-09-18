@@ -65,3 +65,6 @@
 * Pregnancy:
     * Infected participants were pregnant at the time of their infection, uninfected participants were given an index date of their delivery date
 
+### Table 2.1: Schedule of assessments
+
+<img width="1087" alt="Screenshot 2024-09-18 at 9 44 20 AM" src="https://github.com/user-attachments/assets/207ba9e0-c5d2-4db2-9ab0-a7018b728554">
