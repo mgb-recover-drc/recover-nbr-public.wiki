@@ -50,18 +50,18 @@
 ### 2.2 Dates and study visits
 
 * Generally, a participant’s study schedule is based on their index date
-> * For acutely reinfected participants (post-acute participants with a reinfection within 30 days of a visit), the study schedule is based on their most recent positive COVID test result date or, if test not available, the date of COVID symptom onset. This designation is reflected in the REDCap variable “enrl_reinfacute”. Acutely reinfected participants will still be marked as “post-acute” in the “acute_yn” variable. 
-> * Crossover schedule is based on first on-study infection
+    * For acutely reinfected participants (post-acute participants with a reinfection within 30 days of a visit), the study schedule is based on their most recent positive COVID test result date or, if test not available, the date of COVID symptom onset. This designation is reflected in the REDCap variable “enrl_reinfacute”. Acutely reinfected participants will still be marked as “post-acute” in the “acute_yn” variable. 
+    * Crossover schedule is based on first on-study infection
 * Index date (index_dt): 
-> * For infected participants, this is the date of their first COVID infection (first positive COVID test result or, if test not available, date of COVID symptom onset). 
-> * For crossover participants (those who enroll as uninfected and have an on-study infection), this is the date of their first on-study COVID infection. 
-> * For uninfected participants, this is the date of a qualifying negative COVID test result. 
-> * For pregnancy sites, the index date for uninfected participants is the prior delivery date.
+    * For infected participants, this is the date of their first COVID infection (first positive COVID test result or, if test not available, date of COVID symptom onset). 
+    * For crossover participants (those who enroll as uninfected and have an on-study infection), this is the date of their first on-study COVID infection. 
+    * For uninfected participants, this is the date of a qualifying negative COVID test result. 
+    * For pregnancy sites, the index date for uninfected participants is the prior delivery date.
 * Visit date (visit_dt): This is typically the start of the visit. It is manually entered by coordinators based on when surveys are sent out or the planned in-person visit date. Other forms may have different collection dates.
 * Variables for form collection dates typically follow the naming structure “[form prefix]_colldt”. These variables are automatically filled in when the form is initiated as a survey.
 * The study schedule is calculated based on 90-day increments between visits, with +/- 45 day intervals around the expected visit dates
 * The cut_to_fum function can be used to map visits or forms to their corresponding study visit month based on the number of days between index and the visit date or form collection date
 * For analyses that primarily use data from one form, we generally recommend using that form’s collection date to determine the time since index, rather than the visit_dt with the same redcap_event_name. This is because forms may sometimes be completed much later than the date the Visit form was initiated.
 * Pregnancy:
-> * Infected participants were pregnant at the time of their infection, uninfected participants were given an index date of their delivery date
+    * Infected participants were pregnant at the time of their infection, uninfected participants were given an index date of their delivery date
 
